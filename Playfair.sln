@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Playfair", "Playfair\Playfair.csproj", "{EBAA3D32-7089-4A24-8D45-1C625E82527F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBAA3D32-7089-4A24-8D45-1C625E82527F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBAA3D32-7089-4A24-8D45-1C625E82527F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBAA3D32-7089-4A24-8D45-1C625E82527F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBAA3D32-7089-4A24-8D45-1C625E82527F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3580EEE3-DF63-4DF3-9EB9-2ED03E2B9A86}
+	EndGlobalSection
+EndGlobal
